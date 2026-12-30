@@ -1,0 +1,6 @@
+# 项目管理插件的 bundle 补丁层。
+# 安装为 bundle 后，这一行会在 profile 中挂载 Host 插件；
+# 浏览器侧通过 package.json 的 dsh.client 声明加载 lib/client.js。
+- insert:
+    - id: project-manager
+      name: 'dsh-plugin-project-manager'

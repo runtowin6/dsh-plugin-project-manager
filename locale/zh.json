@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "项目管理",
+    "description": "在左侧栏管理多项目待办：周甘特图、周统计、优先级、大需求与子需求，并与 Agent 工具共享同一份数据。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

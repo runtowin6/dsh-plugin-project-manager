@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Project manager",
+    "description": "Track project to-dos in a sidebar panel with a weekly Gantt view, priorities, sub-tasks, and agent tools.",
+    "detail": "docs/DETAIL.md"
+  }
+}
