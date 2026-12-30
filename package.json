@@ -3,6 +3,21 @@
   "version": "0.2.0",
   "type": "module",
   "description": "项目管理插件：左侧栏入口浏览多项目待办、录入任务与截止日期，并与 Agent 工具共享同一份数据",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "project-management",
+    "todo",
+    "gantt"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/runtowin6/dsh-plugin-project-manager.git"
+  },
+  "homepage": "https://github.com/runtowin6/dsh-plugin-project-manager#readme",
+  "bugs": {
+    "url": "https://github.com/runtowin6/dsh-plugin-project-manager/issues"
+  },
   "main": "lib/index.js",
   "exports": {
     ".": {
@@ -21,7 +36,10 @@
     "cordis.patch.yml",
     "locale/*.json",
     "docs",
-    "icon.svg"
+    "assets",
+    "screenshots.json",
+    "icon.svg",
+    "icon-180.png"
   ],
   "license": "MIT",
   "engines": {

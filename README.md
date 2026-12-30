@@ -92,19 +92,28 @@ dsh-plugin-project-manager/
 
 页面请求动作：`state` / `createProject` / `renameProject` / `deleteProject` / `addTodo` / `updateTodo` / `setTodoPriority` / `setTodosPriority`（批量）/ `toggleTodo` / `setTodoStatus` / `deleteTodo`，均返回 `{ ok: true, state, ... }` 或 `{ ok: false, error }`。
 
+## 截图
+
+![项目管理面板：左侧栏入口与周甘特图](assets/screenshot-1.png)
+
+![周甘特图、周节点与任务卡片](assets/screenshot-2.png)
+
 ## 安装
+
+仓库：<https://github.com/runtowin6/dsh-plugin-project-manager> · Release：<https://github.com/runtowin6/dsh-plugin-project-manager/releases>
 
 在 DSH 中把该插件作为 bundle 安装到 profile（任选一种来源）：
 
 ```powershell
-# 从 tgz 安装（发送给他人时最常用）
+# 从 GitHub Release 下载 tgz 后安装（无需克隆仓库）
+curl.exe -L -o dsh-plugin-project-manager-0.2.0.tgz https://github.com/runtowin6/dsh-plugin-project-manager/releases/download/v0.2.0/dsh-plugin-project-manager-0.2.0.tgz
 dsh plugin add .\dsh-plugin-project-manager-0.2.0.tgz
 
 # 从 npm 安装（发布后）
 dsh plugin add dsh-plugin-project-manager
 
-# 从 Git 安装（建议固定 commit）
-dsh plugin add github:<user>/<repo>#<commit-sha>
+# 从 Git 安装（固定到 v0.2.0 tag，或换成具体 commit）
+dsh plugin add github:runtowin6/dsh-plugin-project-manager#v0.2.0
 
 # 本地开发：link 方式
 pnpm add "link:C:\path\to\dsh-plugin-project-manager"
@@ -129,8 +138,9 @@ npm publish --access public
 ### 元信息
 
 - `locale/en.json` / `locale/zh.json`：插件标题、描述与详情文档路径
-- `icon.svg`：插件图标
+- `icon.svg`：插件图标；`icon-180.png`：180×180 位图图标（供列表/商店使用）
 - `docs/DETAIL.md` / `docs/DETAIL.zh.md` + `docs/preview.svg`：详情页预览图
+- `screenshots.json`：插件列表截图清单（`assets/screenshot-1.png`、`assets/screenshot-2.png`）
 
 
 ## 说明
